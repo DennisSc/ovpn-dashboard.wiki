@@ -1,7 +1,7 @@
 ## How to set up openVPN Dashboard
 
 
-Prerequisite is debian "jessie" 8.3 linux
+Prerequisite is debian "jessie" 8.3 linux  with "sudo" package installed
 
 `# apt-get update`<br>
 `# apt-get install lighttpd`<br>
